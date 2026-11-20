@@ -1,28 +1,47 @@
-AI Lab Test 1
+# Smart Parking Space Allocation System
 
-1. Water Jug Problem
+## About the Project
+Smart Parking Space Allocation System is a Prolog-based project designed to allocate parking spaces to vehicles according to their parking requirements. It demonstrates intelligent parking space allocation using different vehicle types and parking space availability.
 
-- Algorithm: Breadth-First Search (BFS)
-- Solves the water jug problem and prints the solution steps.
+## Features
+- Parking space allocation for different vehicle types
+- Car parking allocation
+- Bike parking allocation
+- Ambulance parking allocation
+- Excludes occupied parking spaces from allocation
+- Demonstrates parking allocation through test scenarios
 
-2. Missionaries and Cannibals
+## Vehicle Types
+- Car – Regular parking
+- Bike – Compact parking
+- Ambulance – Accessible parking
 
-- Algorithm: Breadth-First Search (BFS)
-- Ensures the missionaries are never outnumbered by cannibals on either riverbank.
+## Parking Configuration
+- Total parking spaces: 10
+- Occupied spaces: P1 and P7
+- Occupied spaces are excluded from allocation.
 
-3. Sudoku Solver
+## Test Scenarios
+1. Car requiring regular parking
+2. Bike requiring compact parking
+3. Ambulance requiring accessible parking
 
-- Algorithm: Backtracking
-- Solves a 9×9 Sudoku puzzle by checking rows, columns, and 3×3 subgrids.
+## Technology Used
+- Turbo Prolog
+- Prolog Programming Language
 
-Requirements
+## Project File
+`PARKING.PRO`
 
-Python 3
+## How to Run
+1. Open Turbo Prolog.
+2. Load `PARKING.PRO`.
+3. Compile the program.
+4. Execute the predefined `GOAL`.
+5. Observe the parking space allocation results for the test scenarios.
 
-How to Run
+## Purpose
+The purpose of this project is to demonstrate how logic programming can be used to solve parking space allocation problems by matching vehicle requirements with available parking spaces.
 
-Run each program in the VS Code terminal:
-
-python water_jug.py
-python missionaries_cannibals.py
-python sudoku_solver.py
+## Author
+Student Project – Smart Parking Space Allocation System
